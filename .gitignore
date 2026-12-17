@@ -1,0 +1,27 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+.terraform.tfstate.lock.info
+crash.log
+*.tfvars
+*.tfvars.json
+
+# Local-only provider lock from the Windows mirror
+.terraform.lock.hcl
+
+# Local credentials and overrides
+.env
+.env.*
+.aws/
+.aws-sam/
+*.pem
+*.key
+*.pfx
+*.p12
+*.plan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
